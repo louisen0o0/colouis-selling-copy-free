@@ -15,6 +15,9 @@
 - Claude Code：`/plugin marketplace add louisen0o0/colouis-selling-copy-free`，再 `/plugin install pain-point-selling-copy-lite@colouis`
 - 其他 Agent（Codex、Cursor、Gemini CLI……）：`npx skills add louisen0o0/colouis-selling-copy-free`
 
+## 在 Gemini 里用
+下载技能包（[colouis-selling-copy-free.zip](https://drive.google.com/file/d/1RVYBZV8AWN7xdMf341RycWfsFFhiJfnk/view)），打开 gemini.google.com → 设置 → 技能 → 创建 → 上传，选这个 zip；之后在对话里输入 `@colouis-selling-copy-free`，再给商品材料。需要年满 18 岁的个人 Google 账号。
+
 ## 免费版和完整版
 
 - 免费版：每次一版，想像度固定在第 2 级。

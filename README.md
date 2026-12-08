@@ -15,6 +15,9 @@ A free prompt that helps small sellers identify why a buyer might hesitate, then
 - Claude Code: `/plugin marketplace add louisen0o0/colouis-selling-copy-free`, then `/plugin install pain-point-selling-copy-lite@colouis`
 - Other agents (Codex, Cursor, Gemini CLI…): `npx skills add louisen0o0/colouis-selling-copy-free`
 
+## Use it in Gemini
+Download the skill package ([colouis-selling-copy-free.zip](https://drive.google.com/file/d/1RVYBZV8AWN7xdMf341RycWfsFFhiJfnk/view)), open gemini.google.com → Settings → Skills → Create → Upload, pick the zip, then type `@colouis-selling-copy-free` in a chat and give it your product details. Needs a personal Google account (18+).
+
 ## Free and full editions
 
 - Free: one draft at a time, with imagination fixed at level 2.
