@@ -1,7 +1,7 @@
 {
   "name": "pain-point-selling-copy-lite",
   "displayName": "COLOuis Selling Copy (Free)",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "description": "Finds why buyers hesitate and turns one product fact into a selling point. Writes conversion copy for 10 platforms (App Store, Google Play, search ads, Facebook/Instagram, TikTok, Amazon, Etsy, posters…) in the buyer's language.",
   "icon": ".claude-plugin/icon.png",
   "author": {
@@ -10,6 +10,7 @@
   },
   "homepage": "https://salaco.dev/selling-copy",
   "repository": "https://github.com/louisen0o0/colouis-selling-copy-free",
+  "privacyPolicyUrl": "https://github.com/louisen0o0/colouis-selling-copy-free/blob/main/PRIVACY.md",
   "license": "CC-BY-NC-4.0",
   "keywords": [
     "copywriting",
