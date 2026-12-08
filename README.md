@@ -1,0 +1,29 @@
+# COLOuis Selling Copy Lite
+
+A free prompt that helps small sellers identify why a buyer might hesitate, then turn a product fact into one selling point and one draft.
+
+## Use it
+
+1. Copy the full text of [free_en.md](free_en.md) into the AI chat you already use.
+2. Give it your product, intended buyer, price, sales platform, verifiable product facts, and writing language.
+3. Check the draft against what you actually sell before publishing it.
+
+[简体中文](README.zh-Hans.md) · [Claude plugin source](skills/pain-point-selling-copy-lite/)
+
+## Install as a skill
+
+- Claude Code: `/plugin marketplace add louisen0o0/colouis-selling-copy-free`, then `/plugin install pain-point-selling-copy-lite@colouis`
+- Other agents (Codex, Cursor, Gemini CLI…): `npx skills add louisen0o0/colouis-selling-copy-free`
+
+## Free and full editions
+
+- Free: one draft at a time, with imagination fixed at level 2.
+- Full: three ranked drafts, adjustable imagination levels 1–5, 18 languages and 10 platforms (incl. Etsy and Amazon). Business-to-business writing and large-scale production are available in higher editions.
+
+[Full edition](https://salaco.dev/selling-copy)
+
+## License
+
+See [LICENSE](LICENSE) for CC BY-NC 4.0. COLOuis also permits you to run the unmodified free prompt internally to produce copy for your own business. This additional permission does not authorize reselling the prompt itself.
+
+COLOuis

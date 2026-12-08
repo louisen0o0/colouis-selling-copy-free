@@ -1,0 +1,15 @@
+{
+  "name": "colouis",
+  "description": "COLOuis free marketing-copy skills for small sellers.",
+  "owner": {
+    "name": "COLOuis",
+    "url": "https://salaco.dev/selling-copy"
+  },
+  "plugins": [
+    {
+      "name": "pain-point-selling-copy-lite",
+      "source": "./skills/pain-point-selling-copy-lite",
+      "description": "Free version of the COLOuis Selling Copy Skill: find the one pain point buyers will pay to fix, then write marketing copy around a single selling point."
+    }
+  ]
+}
