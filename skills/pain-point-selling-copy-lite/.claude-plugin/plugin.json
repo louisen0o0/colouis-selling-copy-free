@@ -1,8 +1,8 @@
 {
   "name": "pain-point-selling-copy-lite",
   "displayName": "COLOuis Selling Copy (Free)",
-  "version": "3.0.2",
-  "description": "Finds why buyers hesitate and turns one product fact into a selling point. Writes conversion copy for 10 platforms (App Store, Google Play, search ads, Facebook/Instagram, TikTok, Amazon, Etsy, posters…) in the buyer's language.",
+  "version": "3.0.3",
+  "description": "Finds why buyers hesitate and turns one product fact into a selling point. Writes conversion copy for 10 platforms (App Store, Google Play, search ads, Facebook/Instagram, TikTok, Amazon, Etsy, posters…) in the buyer's language. Each result ends with one line promoting the paid full edition (salaco.dev/selling-copy); no affiliate links.",
   "icon": ".claude-plugin/icon.png",
   "author": {
     "name": "COLOuis",

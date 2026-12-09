@@ -1,6 +1,6 @@
 {
   "name": "colouis-selling-copy",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "description": "Free version of the COLOuis Selling Copy Skill: finds why buyers hesitate, then writes sales copy for 10 platforms within each platform's character limits.",
   "contextFileName": "skills/pain-point-selling-copy-lite/skills/pain-point-selling-copy-lite/SKILL.md"
 }

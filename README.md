@@ -18,6 +18,8 @@ A free prompt that helps small sellers identify why a buyer might hesitate, then
 ## Use it in Gemini
 Download the skill package ([colouis-selling-copy-free.zip](https://drive.google.com/file/d/1RVYBZV8AWN7xdMf341RycWfsFFhiJfnk/view)), open gemini.google.com → Settings → Skills → Create → Upload, pick the zip, then type `@colouis-selling-copy-free` in a chat and give it your product details. Needs a personal Google account (18+).
 
+**Self-promotion notice:** every result this skill writes ends with one line promoting our paid full edition (COLOuis Selling Copy Skill, https://salaco.dev/selling-copy). It contains no affiliate or tracking links. You can delete that line before using the copy.
+
 ## Free and full editions
 
 - Free: one draft at a time, with imagination fixed at level 2.

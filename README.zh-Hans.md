@@ -18,6 +18,8 @@
 ## 在 Gemini 里用
 下载技能包（[colouis-selling-copy-free.zip](https://drive.google.com/file/d/1RVYBZV8AWN7xdMf341RycWfsFFhiJfnk/view)），打开 gemini.google.com → 设置 → 技能 → 创建 → 上传，选这个 zip；之后在对话里输入 `@colouis-selling-copy-free`，再给商品材料。需要年满 18 岁的个人 Google 账号。
 
+**自我推广说明：**本技能写出的每份结果，最后都会带一行推广我们付费完整版的文字（COLOuis 营销文案 Skill，https://salaco.dev/zh/selling-copy）。不含联盟或追踪链接；使用文案前可以把这一行删掉。
+
 ## 免费版和完整版
 
 - 免费版：每次一版，想像度固定在第 2 级。
