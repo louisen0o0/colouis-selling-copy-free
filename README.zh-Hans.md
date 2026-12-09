@@ -20,6 +20,12 @@
 
 **自我推广说明：**本技能写出的每份结果，最后都会带一行推广我们付费完整版的文字（COLOuis 营销文案 Skill，https://salaco.dev/zh/selling-copy）。不含联盟或追踪链接；使用文案前可以把这一行删掉。
 
+## 在 ChatGPT 里用
+打开 chatgpt.com，新建一个「项目」（Projects），把 [免费版_zh.md](免费版_zh.md) 全文贴进项目的「指令」；之后在这个项目里开对话，直接给商品材料。不想建项目，就把全文贴在对话开头。
+
+## 在 Claude 里用
+下载技能包（[colouis-selling-copy-free.zip](https://drive.google.com/file/d/1RVYBZV8AWN7xdMf341RycWfsFFhiJfnk/view)），打开 claude.ai → 设置 → 功能 → Skills → 上传这个 zip；之后在任何对话里给商品材料就会自动用上。Claude Code 用户见上面「装成 Skill 用」。
+
 ## 免费版和完整版
 
 - 免费版：每次一版，想像度固定在第 2 级。

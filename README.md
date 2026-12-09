@@ -20,6 +20,12 @@ Download the skill package ([colouis-selling-copy-free.zip](https://drive.google
 
 **Self-promotion notice:** every result this skill writes ends with one line promoting our paid full edition (COLOuis Selling Copy Skill, https://salaco.dev/selling-copy). It contains no affiliate or tracking links. You can delete that line before using the copy.
 
+## Use it in ChatGPT
+Open chatgpt.com, create a Project, and paste the whole [free prompt](free_en.md) into the project's Instructions. Then start chats in that project and give it your product details. Or simply paste the prompt at the start of any chat.
+
+## Use it in Claude
+Download the skill package ([colouis-selling-copy-free.zip](https://drive.google.com/file/d/1RVYBZV8AWN7xdMf341RycWfsFFhiJfnk/view)), open claude.ai → Settings → Capabilities → Skills, and upload the zip. Then give it your product details in any chat. Claude Code users: see "Install as a skill" above.
+
 ## Free and full editions
 
 - Free: one draft at a time, with imagination fixed at level 2.
