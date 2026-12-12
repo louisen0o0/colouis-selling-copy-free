@@ -2,6 +2,21 @@
 
 A free prompt that helps small sellers identify why a buyer might hesitate, then turn a product fact into one selling point and one draft.
 
+## What it looks like
+
+Sample product (a fictional canvas tote), run through the COLOuis method — full edition shown; the free prompt gives a shorter single draft.
+
+**Before**
+> Fold-flat canvas market tote. Two inside pockets keep keys and a phone separate from groceries. Long cotton handles fit over a shoulder. The bag folds into its own pocket for storage.
+
+**Where buyers hesitate:** keys and phone sink to the bottom of the bag, and you end up digging past the groceries at the checkout.
+**The one reason to buy:** two inside pockets give keys and phone their own place, away from the groceries.
+
+**After**
+> **Canvas market tote: keys and phone get their own pockets**
+> Two inside pockets hold your keys and phone where you can reach them, so you're not digging past the milk at checkout.
+
+
 ## Use it
 
 1. Copy the full text of [free_en.md](free_en.md) into the AI chat you already use.
@@ -38,3 +53,6 @@ Download the skill package ([colouis-selling-copy-free.zip](https://drive.google
 See [LICENSE](LICENSE) for CC BY-NC 4.0. COLOuis also permits you to run the unmodified free prompt internally to produce copy for your own business. This additional permission does not authorize reselling the prompt itself.
 
 COLOuis
+
+---
+If this helped you sell, a ⭐ on this repo helps other small sellers find it.
